@@ -1,0 +1,139 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1400" height="1385" viewBox="0 0 1400 1385" font-family="Segoe UI, Arial, sans-serif"><title>Clases y relaciones de persistencia</title>
+<defs><marker id="flecha" markerWidth="10" markerHeight="10" refX="9" refY="5" orient="auto"><path d="M1 1L9 5L1 9" stroke="#486570" fill="none" stroke-width="1.2"/></marker><marker id="herencia" markerWidth="13" markerHeight="13" refX="12" refY="6" orient="auto"><path d="M1 1L12 6L1 11Z" stroke="#486570" fill="white" stroke-width="1.1"/></marker></defs>
+<rect x="0" y="0" width="1400" height="1385" rx="0" fill="#fbfdfd" stroke="none" stroke-width="1.5"/>
+<text x="55" y="52" text-anchor="start" font-size="16" font-weight="700" fill="#08796e">GASRED    /    CASO 01   ·   03 / 03</text>
+<text x="55" y="104" text-anchor="start" font-size="35" font-weight="700" fill="#122f3a">Clases y relaciones de persistencia</text>
+<path d="M55 129H1345" stroke="#abc8c7" stroke-width="1.8" fill="none" />
+<rect x="55" y="180" width="240" height="114" rx="9" fill="white" stroke="#abc8c7" stroke-width="1.5"/>
+<rect x="56" y="181" width="238" height="44" rx="9" fill="#e6f6f2" stroke="none" stroke-width="1.5"/>
+<text x="175" y="209" text-anchor="middle" font-size="19" font-weight="700" fill="#08796e">Controlador</text>
+<text x="72" y="252" text-anchor="start" font-size="17" font-weight="500" fill="#122f3a">atender()</text>
+<text x="72" y="279" text-anchor="start" font-size="17" font-weight="500" fill="#122f3a">entrar()</text>
+<rect x="386" y="180" width="278" height="168" rx="9" fill="white" stroke="#abc8c7" stroke-width="1.5"/>
+<rect x="387" y="181" width="276" height="44" rx="9" fill="#e6f6f2" stroke="none" stroke-width="1.5"/>
+<text x="525" y="209" text-anchor="middle" font-size="19" font-weight="700" fill="#08796e">ServicioConsumo</text>
+<text x="403" y="252" text-anchor="start" font-size="17" font-weight="500" fill="#122f3a">enviar()  ·  ver()</text>
+<text x="403" y="279" text-anchor="start" font-size="17" font-weight="500" fill="#122f3a">revisar()</text>
+<text x="403" y="306" text-anchor="start" font-size="17" font-weight="500" fill="#122f3a">validarAlcance()</text>
+<text x="403" y="333" text-anchor="start" font-size="17" font-weight="500" fill="#122f3a">calcular()</text>
+<rect x="750" y="180" width="282" height="192" rx="9" fill="white" stroke="#abc8c7" stroke-width="1.5"/>
+<rect x="751" y="181" width="280" height="68" rx="9" fill="#e6f6f2" stroke="none" stroke-width="1.5"/>
+<text x="891" y="202" text-anchor="middle" font-size="15" font-weight="600" fill="#486570">«interface»</text>
+<text x="891" y="230" text-anchor="middle" font-size="19" font-weight="700" fill="#08796e">Repositorio</text>
+<text x="767" y="276" text-anchor="start" font-size="17" font-weight="500" fill="#122f3a">expediente()  ·  detalle()</text>
+<text x="767" y="303" text-anchor="start" font-size="17" font-weight="500" fill="#122f3a">buscarClave()</text>
+<text x="767" y="330" text-anchor="start" font-size="17" font-weight="500" fill="#122f3a">guardar()  ·  devolver()</text>
+<text x="767" y="357" text-anchor="start" font-size="17" font-weight="500" fill="#122f3a">transaccion()</text>
+<rect x="1110" y="180" width="235" height="141" rx="9" fill="white" stroke="#abc8c7" stroke-width="1.5"/>
+<rect x="1111" y="181" width="233" height="44" rx="9" fill="#e6f6f2" stroke="none" stroke-width="1.5"/>
+<text x="1227.5" y="209" text-anchor="middle" font-size="19" font-weight="700" fill="#08796e">RepositorioPDO</text>
+<text x="1127" y="252" text-anchor="start" font-size="17" font-weight="500" fill="#122f3a">pdo · PDO</text>
+<text x="1127" y="279" text-anchor="start" font-size="17" font-weight="500" fill="#122f3a">ejecutar()</text>
+<text x="1127" y="306" text-anchor="start" font-size="17" font-weight="500" fill="#122f3a">registrar()</text>
+<rect x="386" y="421" width="278" height="141" rx="9" fill="white" stroke="#abc8c7" stroke-width="1.5"/>
+<rect x="387" y="422" width="276" height="44" rx="9" fill="#e6f6f2" stroke="none" stroke-width="1.5"/>
+<text x="525" y="450" text-anchor="middle" font-size="19" font-weight="700" fill="#08796e">Tarifa</text>
+<text x="403" y="493" text-anchor="start" font-size="17" font-weight="500" fill="#122f3a">limite, fijo · int</text>
+<text x="403" y="520" text-anchor="start" font-size="17" font-weight="500" fill="#122f3a">tarifa_base, tarifa_extra</text>
+<text x="403" y="547" text-anchor="start" font-size="17" font-weight="500" fill="#122f3a">calcular()</text>
+<rect x="55" y="421" width="240" height="138" rx="9" fill="white" stroke="#abc8c7" stroke-width="1.5"/>
+<rect x="56" y="422" width="238" height="68" rx="9" fill="#e6f6f2" stroke="none" stroke-width="1.5"/>
+<text x="175" y="443" text-anchor="middle" font-size="15" font-weight="600" fill="#486570">«abstract»</text>
+<text x="175" y="471" text-anchor="middle" font-size="19" font-weight="700" fill="#08796e">Reporte</text>
+<text x="72" y="517" text-anchor="start" font-size="17" font-weight="500" fill="#122f3a">consultar()</text>
+<text x="72" y="544" text-anchor="start" font-size="17" font-weight="500" fill="#122f3a">renderizar()</text>
+<rect x="750" y="434" width="265" height="87" rx="9" fill="white" stroke="#abc8c7" stroke-width="1.5"/>
+<rect x="751" y="435" width="263" height="44" rx="9" fill="#e6f6f2" stroke="none" stroke-width="1.5"/>
+<text x="882.5" y="463" text-anchor="middle" font-size="19" font-weight="700" fill="#08796e">ReporteHTML</text>
+<text x="767" y="506" text-anchor="start" font-size="17" font-weight="500" fill="#122f3a">renderizar() → React</text>
+<rect x="1080" y="434" width="265" height="87" rx="9" fill="white" stroke="#abc8c7" stroke-width="1.5"/>
+<rect x="1081" y="435" width="263" height="44" rx="9" fill="#e6f6f2" stroke="none" stroke-width="1.5"/>
+<text x="1212.5" y="463" text-anchor="middle" font-size="19" font-weight="700" fill="#08796e">ReporteCSV</text>
+<text x="1097" y="506" text-anchor="start" font-size="17" font-weight="500" fill="#122f3a">renderizar() → CSV</text>
+<path d="M295 229H386" stroke="#486570" stroke-width="1.8" fill="none" marker-end="url(#flecha)"/>
+<path d="M664 230H750" stroke="#486570" stroke-width="1.8" fill="none" marker-end="url(#flecha)"/>
+<path d="M1110 228H1032" stroke="#486570" stroke-width="1.8" fill="none" stroke-dasharray="7 5" marker-end="url(#herencia)"/>
+<path d="M525 348V421" stroke="#486570" stroke-width="1.8" fill="none" marker-end="url(#flecha)"/>
+<path d="M175 294V421" stroke="#486570" stroke-width="1.8" fill="none" marker-end="url(#flecha)"/>
+<path d="M882 521V610H175V559" stroke="#486570" stroke-width="1.8" fill="none" marker-end="url(#herencia)"/>
+<path d="M1212 521V610H882" stroke="#486570" stroke-width="1.8" fill="none" />
+<text x="56" y="679" text-anchor="start" font-size="25" font-weight="700" fill="#122f3a">Datos de una solicitud</text>
+<path d="M55 703H1345" stroke="#abc8c7" stroke-width="1.8" fill="none" />
+<rect x="55" y="749" width="238" height="141" rx="9" fill="white" stroke="#abc8c7" stroke-width="1.5"/>
+<rect x="56" y="750" width="236" height="44" rx="9" fill="#e6f6f2" stroke="none" stroke-width="1.5"/>
+<text x="174" y="778" text-anchor="middle" font-size="19" font-weight="700" fill="#08796e">Cuenta</text>
+<text x="72" y="821" text-anchor="start" font-size="17" font-weight="500" fill="#122f3a">id, sede_id · int</text>
+<text x="72" y="848" text-anchor="start" font-size="17" font-weight="500" fill="#122f3a">rol · enum</text>
+<text x="72" y="875" text-anchor="start" font-size="17" font-weight="500" fill="#122f3a">usuario · string</text>
+<rect x="406" y="749" width="258" height="141" rx="9" fill="white" stroke="#abc8c7" stroke-width="1.5"/>
+<rect x="407" y="750" width="256" height="44" rx="9" fill="#e6f6f2" stroke="none" stroke-width="1.5"/>
+<text x="535" y="778" text-anchor="middle" font-size="19" font-weight="700" fill="#08796e">Consumo</text>
+<text x="423" y="821" text-anchor="start" font-size="17" font-weight="500" fill="#122f3a">id, sede_id, autor_id</text>
+<text x="423" y="848" text-anchor="start" font-size="17" font-weight="500" fill="#122f3a">estado, versión</text>
+<text x="423" y="875" text-anchor="start" font-size="17" font-weight="500" fill="#122f3a">período, observación</text>
+<rect x="773" y="749" width="268" height="141" rx="9" fill="white" stroke="#abc8c7" stroke-width="1.5"/>
+<rect x="774" y="750" width="266" height="44" rx="9" fill="#e6f6f2" stroke="none" stroke-width="1.5"/>
+<text x="907" y="778" text-anchor="middle" font-size="19" font-weight="700" fill="#08796e">DetalleConsumo</text>
+<text x="790" y="821" text-anchor="start" font-size="17" font-weight="500" fill="#122f3a">origen_id, medidor_id</text>
+<text x="790" y="848" text-anchor="start" font-size="17" font-weight="500" fill="#122f3a">versión, período</text>
+<text x="790" y="875" text-anchor="start" font-size="17" font-weight="500" fill="#122f3a">anterior, actual · int</text>
+<rect x="1146" y="749" width="199" height="141" rx="9" fill="white" stroke="#abc8c7" stroke-width="1.5"/>
+<rect x="1147" y="750" width="197" height="44" rx="9" fill="#e6f6f2" stroke="none" stroke-width="1.5"/>
+<text x="1245.5" y="778" text-anchor="middle" font-size="19" font-weight="700" fill="#08796e">Lectura</text>
+<text x="1163" y="821" text-anchor="start" font-size="17" font-weight="500" fill="#122f3a">id, medidor_id</text>
+<text x="1163" y="848" text-anchor="start" font-size="17" font-weight="500" fill="#122f3a">período</text>
+<text x="1163" y="875" text-anchor="start" font-size="17" font-weight="500" fill="#122f3a">anterior, actual</text>
+<rect x="55" y="1036" width="238" height="141" rx="9" fill="white" stroke="#abc8c7" stroke-width="1.5"/>
+<rect x="56" y="1037" width="236" height="44" rx="9" fill="#e6f6f2" stroke="none" stroke-width="1.5"/>
+<text x="174" y="1065" text-anchor="middle" font-size="19" font-weight="700" fill="#08796e">Historial</text>
+<text x="72" y="1108" text-anchor="start" font-size="17" font-weight="500" fill="#122f3a">cuenta_id, consumo_id</text>
+<text x="72" y="1135" text-anchor="start" font-size="17" font-weight="500" fill="#122f3a">versión, versión_detalle</text>
+<text x="72" y="1162" text-anchor="start" font-size="17" font-weight="500" fill="#122f3a">evento, motivo, fecha</text>
+<rect x="406" y="1036" width="258" height="141" rx="9" fill="white" stroke="#abc8c7" stroke-width="1.5"/>
+<rect x="407" y="1037" width="256" height="44" rx="9" fill="#e6f6f2" stroke="none" stroke-width="1.5"/>
+<text x="535" y="1065" text-anchor="middle" font-size="19" font-weight="700" fill="#08796e">Confirmación</text>
+<text x="423" y="1108" text-anchor="start" font-size="17" font-weight="500" fill="#122f3a">consumo_id, cuenta_id</text>
+<text x="423" y="1135" text-anchor="start" font-size="17" font-weight="500" fill="#122f3a">clave, huella, fecha</text>
+<text x="423" y="1162" text-anchor="start" font-size="17" font-weight="500" fill="#122f3a">límite, tarifas, total</text>
+<rect x="773" y="1036" width="268" height="141" rx="9" fill="white" stroke="#abc8c7" stroke-width="1.5"/>
+<rect x="774" y="1037" width="266" height="44" rx="9" fill="#e6f6f2" stroke="none" stroke-width="1.5"/>
+<text x="907" y="1065" text-anchor="middle" font-size="19" font-weight="700" fill="#08796e">Cargo</text>
+<text x="790" y="1108" text-anchor="start" font-size="17" font-weight="500" fill="#122f3a">detalle_id, medidor_id</text>
+<text x="790" y="1135" text-anchor="start" font-size="17" font-weight="500" fill="#122f3a">consumo, básico, exceso</text>
+<text x="790" y="1162" text-anchor="start" font-size="17" font-weight="500" fill="#122f3a">subtotales, importe</text>
+<rect x="1146" y="1036" width="199" height="114" rx="9" fill="white" stroke="#abc8c7" stroke-width="1.5"/>
+<rect x="1147" y="1037" width="197" height="44" rx="9" fill="#e6f6f2" stroke="none" stroke-width="1.5"/>
+<text x="1245.5" y="1065" text-anchor="middle" font-size="19" font-weight="700" fill="#08796e">Medidor</text>
+<text x="1163" y="1108" text-anchor="start" font-size="17" font-weight="500" fill="#122f3a">id, sede_id</text>
+<text x="1163" y="1135" text-anchor="start" font-size="17" font-weight="500" fill="#122f3a">código, activo</text>
+<path d="M293 808L406 808" stroke="#486570" stroke-width="1.8" fill="none" />
+<text x="314" y="798" text-anchor="middle" font-size="16" font-weight="700" fill="#486570">1</text>
+<text x="380" y="798" text-anchor="middle" font-size="16" font-weight="700" fill="#486570">0..*</text>
+<path d="M664 808L773 808" stroke="#486570" stroke-width="1.8" fill="none" />
+<text x="685" y="798" text-anchor="middle" font-size="16" font-weight="700" fill="#486570">1</text>
+<text x="747" y="798" text-anchor="middle" font-size="16" font-weight="700" fill="#486570">1..*</text>
+<path d="M1041 808L1146 808" stroke="#486570" stroke-width="1.8" fill="none" />
+<text x="1062" y="798" text-anchor="middle" font-size="16" font-weight="700" fill="#486570">0..*</text>
+<text x="1120" y="798" text-anchor="middle" font-size="16" font-weight="700" fill="#486570">1</text>
+<path d="M535 890L535 1036" stroke="#486570" stroke-width="1.8" fill="none" />
+<text x="553" y="914" text-anchor="middle" font-size="16" font-weight="700" fill="#486570">1</text>
+<text x="560" y="1025" text-anchor="middle" font-size="16" font-weight="700" fill="#486570">0..1</text>
+<path d="M664 1114L773 1114" stroke="#486570" stroke-width="1.8" fill="none" />
+<text x="685" y="1104" text-anchor="middle" font-size="16" font-weight="700" fill="#486570">1</text>
+<text x="747" y="1104" text-anchor="middle" font-size="16" font-weight="700" fill="#486570">1..*</text>
+<path d="M907 890L907 1036" stroke="#486570" stroke-width="1.8" fill="none" />
+<text x="925" y="914" text-anchor="middle" font-size="16" font-weight="700" fill="#486570">1</text>
+<text x="932" y="1025" text-anchor="middle" font-size="16" font-weight="700" fill="#486570">0..1</text>
+<path d="M1248 890L1248 1036" stroke="#486570" stroke-width="1.8" fill="none" />
+<text x="1266" y="914" text-anchor="middle" font-size="16" font-weight="700" fill="#486570">0..*</text>
+<text x="1273" y="1025" text-anchor="middle" font-size="16" font-weight="700" fill="#486570">1</text>
+<path d="M440 890V948H217V1036" stroke="#486570" stroke-width="1.8" fill="none" />
+<text x="454" y="920" text-anchor="middle" font-size="16" font-weight="700" fill="#122f3a">1</text>
+<text x="244" y="1022" text-anchor="middle" font-size="16" font-weight="700" fill="#122f3a">1..*</text>
+<path d="M127 890L127 1036" stroke="#486570" stroke-width="1.8" fill="none" />
+<text x="145" y="914" text-anchor="middle" font-size="16" font-weight="700" fill="#486570">1</text>
+<text x="152" y="1025" text-anchor="middle" font-size="16" font-weight="700" fill="#486570">0..*</text>
+<rect x="55" y="1235" width="1290" height="93" rx="9" fill="#e6f6f2" stroke="none" stroke-width="1.5"/>
+<text x="78" y="1273" text-anchor="start" font-size="18" font-weight="700" fill="#08796e">Unicidad en MySQL</text>
+<text x="78" y="1302" text-anchor="start" font-size="18" font-weight="500" fill="#122f3a">Una confirmación por consumo, una operación por clave y un cargo por medidor y período.</text>
+</svg>

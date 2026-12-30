@@ -1,0 +1,54 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1400" height="1080" viewBox="0 0 1400 1080" font-family="Segoe UI, Arial, sans-serif"><title>Casos de uso por perfil</title>
+<defs><marker id="flecha" markerWidth="10" markerHeight="10" refX="9" refY="5" orient="auto"><path d="M1 1L9 5L1 9" stroke="#486570" fill="none" stroke-width="1.2"/></marker><marker id="herencia" markerWidth="13" markerHeight="13" refX="12" refY="6" orient="auto"><path d="M1 1L12 6L1 11Z" stroke="#486570" fill="white" stroke-width="1.1"/></marker></defs>
+<rect x="0" y="0" width="1400" height="1080" rx="0" fill="#fbfdfd" stroke="none" stroke-width="1.5"/>
+<text x="55" y="52" text-anchor="start" font-size="16" font-weight="700" fill="#08796e">GASRED    /    CASO 01   ·   01 / 03</text>
+<text x="55" y="104" text-anchor="start" font-size="35" font-weight="700" fill="#122f3a">Casos de uso por perfil</text>
+<path d="M55 129H1345" stroke="#abc8c7" stroke-width="1.8" fill="none" />
+<rect x="265" y="164" width="1078" height="790" rx="15" fill="white" stroke="#abc8c7" stroke-width="1.5"/>
+<text x="299" y="203" text-anchor="start" font-size="21" font-weight="700" fill="#08796e">Consumo de gas por sede</text>
+<circle cx="148" cy="271" r="16" stroke="#08796e" stroke-width="3" fill="none"/><path d="M148 287v54m-32 -36h64m-32 36l-27 31m27 -31l27 31" stroke="#08796e" stroke-width="1.8" fill="none" />
+<text x="148" y="401" text-anchor="middle" font-size="21" font-weight="700" fill="#122f3a">Operador</text>
+<circle cx="148" cy="566" r="16" stroke="#08796e" stroke-width="3" fill="none"/><path d="M148 582v54m-32 -36h64m-32 36l-27 31m27 -31l27 31" stroke="#08796e" stroke-width="1.8" fill="none" />
+<text x="148" y="696" text-anchor="middle" font-size="21" font-weight="700" fill="#122f3a">Supervisor</text>
+<circle cx="148" cy="811" r="16" stroke="#08796e" stroke-width="3" fill="none"/><path d="M148 827v54m-32 -36h64m-32 36l-27 31m27 -31l27 31" stroke="#08796e" stroke-width="1.8" fill="none" />
+<text x="148" y="941" text-anchor="middle" font-size="21" font-weight="700" fill="#122f3a">Auditoría</text>
+<path d="M180 305L377 274M180 305L377 414M180 600L377 274M180 600L377 554M180 600L377 694M180 845H377" stroke="#486570" stroke-width="1.8" fill="none" />
+<ellipse cx="548" cy="274" rx="171" ry="50" fill="#e6f6f2" stroke="#08796e" stroke-width="1.5"/>
+<text x="548" y="266" text-anchor="middle" font-size="15" font-weight="700" fill="#08796e">CU01</text>
+<text x="548" y="292" text-anchor="middle" font-size="19" font-weight="650" fill="#122f3a">Consultar expediente</text>
+<ellipse cx="548" cy="414" rx="171" ry="50" fill="#e6f6f2" stroke="#08796e" stroke-width="1.5"/>
+<text x="548" y="406" text-anchor="middle" font-size="15" font-weight="700" fill="#08796e">CU02</text>
+<text x="548" y="432" text-anchor="middle" font-size="19" font-weight="650" fill="#122f3a">Enviar o reenviar solicitud</text>
+<ellipse cx="548" cy="554" rx="171" ry="50" fill="#e6f6f2" stroke="#08796e" stroke-width="1.5"/>
+<text x="548" y="546" text-anchor="middle" font-size="15" font-weight="700" fill="#08796e">CU03</text>
+<text x="548" y="572" text-anchor="middle" font-size="19" font-weight="650" fill="#122f3a">Calcular y confirmar</text>
+<ellipse cx="548" cy="694" rx="171" ry="50" fill="#e6f6f2" stroke="#08796e" stroke-width="1.5"/>
+<text x="548" y="686" text-anchor="middle" font-size="15" font-weight="700" fill="#08796e">CU04</text>
+<text x="548" y="712" text-anchor="middle" font-size="19" font-weight="650" fill="#122f3a">Devolver con motivo</text>
+<ellipse cx="548" cy="845" rx="171" ry="50" fill="#e6f6f2" stroke="#08796e" stroke-width="1.5"/>
+<text x="548" y="837" text-anchor="middle" font-size="15" font-weight="700" fill="#08796e">CU05</text>
+<text x="548" y="863" text-anchor="middle" font-size="19" font-weight="650" fill="#122f3a">Consultar resumen</text>
+<ellipse cx="1110" cy="554" rx="171" ry="50" fill="#e6f6f2" stroke="#08796e" stroke-width="1.5"/>
+<text x="1110" y="546" text-anchor="middle" font-size="15" font-weight="700" fill="#08796e">CU06</text>
+<text x="1110" y="572" text-anchor="middle" font-size="19" font-weight="650" fill="#122f3a">Validar permisos</text>
+<ellipse cx="1110" cy="845" rx="171" ry="50" fill="#e6f6f2" stroke="#08796e" stroke-width="1.5"/>
+<text x="1110" y="837" text-anchor="middle" font-size="15" font-weight="700" fill="#08796e">CU07</text>
+<text x="1110" y="863" text-anchor="middle" font-size="19" font-weight="650" fill="#122f3a">Exportar CSV</text>
+<path d="M719 414L976 522" stroke="#486570" stroke-width="1.8" fill="none" stroke-dasharray="7 5" marker-end="url(#flecha)"/>
+<path d="M719 554H939" stroke="#486570" stroke-width="1.8" fill="none" stroke-dasharray="7 5" marker-end="url(#flecha)"/>
+<path d="M719 694L976 586" stroke="#486570" stroke-width="1.8" fill="none" stroke-dasharray="7 5" marker-end="url(#flecha)"/>
+<path d="M939 845H719" stroke="#486570" stroke-width="1.8" fill="none" stroke-dasharray="7 5" marker-end="url(#flecha)"/>
+<rect x="772" y="448" width="122" height="29" rx="9" fill="white" stroke="none" stroke-width="1.5"/>
+<text x="833" y="469" text-anchor="middle" font-size="17" font-weight="600" fill="#486570">«include»</text>
+<rect x="772" y="538" width="122" height="29" rx="9" fill="white" stroke="none" stroke-width="1.5"/>
+<text x="833" y="559" text-anchor="middle" font-size="17" font-weight="600" fill="#486570">«include»</text>
+<rect x="772" y="630" width="122" height="29" rx="9" fill="white" stroke="none" stroke-width="1.5"/>
+<text x="833" y="651" text-anchor="middle" font-size="17" font-weight="600" fill="#486570">«include»</text>
+<rect x="772" y="829" width="122" height="29" rx="9" fill="white" stroke="none" stroke-width="1.5"/>
+<text x="833" y="850" text-anchor="middle" font-size="17" font-weight="600" fill="#486570">«extend»</text>
+<text x="1110" y="302" text-anchor="middle" font-size="19" font-weight="700" fill="#08796e">Reglas de acceso</text>
+<text x="1110" y="338" text-anchor="middle" font-size="16" font-weight="500" fill="#486570">Sede de la cuenta y del expediente</text>
+<text x="1110" y="366" text-anchor="middle" font-size="16" font-weight="500" fill="#486570">Solo el autor corrige una devolución</text>
+<text x="1110" y="394" text-anchor="middle" font-size="16" font-weight="500" fill="#486570">El supervisor debe ser otra persona</text>
+<text x="56" y="1010" text-anchor="start" font-size="19" font-weight="500" fill="#486570">Todas las consultas respetan la sede activa. El resumen agrupa los cargos por medidor y filtra por fecha de confirmación.</text>
+</svg>

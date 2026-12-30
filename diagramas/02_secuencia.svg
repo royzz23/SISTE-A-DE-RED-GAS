@@ -1,0 +1,78 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1400" height="1570" viewBox="0 0 1400 1570" font-family="Segoe UI, Arial, sans-serif"><title>Secuencia de confirmación del cargo</title>
+<defs><marker id="flecha" markerWidth="10" markerHeight="10" refX="9" refY="5" orient="auto"><path d="M1 1L9 5L1 9" stroke="#486570" fill="none" stroke-width="1.2"/></marker><marker id="herencia" markerWidth="13" markerHeight="13" refX="12" refY="6" orient="auto"><path d="M1 1L12 6L1 11Z" stroke="#486570" fill="white" stroke-width="1.1"/></marker></defs>
+<rect x="0" y="0" width="1400" height="1570" rx="0" fill="#fbfdfd" stroke="none" stroke-width="1.5"/>
+<text x="55" y="52" text-anchor="start" font-size="16" font-weight="700" fill="#08796e">GASRED    /    CASO 01   ·   02 / 03</text>
+<text x="55" y="104" text-anchor="start" font-size="35" font-weight="700" fill="#122f3a">Secuencia de confirmación del cargo</text>
+<path d="M55 129H1345" stroke="#abc8c7" stroke-width="1.8" fill="none" />
+<rect x="36" y="161" width="220" height="57" rx="9" fill="#e6f6f2" stroke="#abc8c7" stroke-width="1.5"/>
+<text x="146" y="196" text-anchor="middle" font-size="20" font-weight="700" fill="#08796e">React</text>
+<path d="M146 218V1510" stroke="#abc8c7" stroke-width="1.8" fill="none" stroke-dasharray="7 5" />
+<rect x="308" y="161" width="220" height="57" rx="9" fill="#e6f6f2" stroke="#abc8c7" stroke-width="1.5"/>
+<text x="418" y="196" text-anchor="middle" font-size="20" font-weight="700" fill="#08796e">Controlador</text>
+<path d="M418 218V1510" stroke="#abc8c7" stroke-width="1.8" fill="none" stroke-dasharray="7 5" />
+<rect x="590" y="161" width="220" height="57" rx="9" fill="#e6f6f2" stroke="#abc8c7" stroke-width="1.5"/>
+<text x="700" y="196" text-anchor="middle" font-size="20" font-weight="700" fill="#08796e">ServicioConsumo</text>
+<path d="M700 218V1510" stroke="#abc8c7" stroke-width="1.8" fill="none" stroke-dasharray="7 5" />
+<rect x="866" y="161" width="220" height="57" rx="9" fill="#e6f6f2" stroke="#abc8c7" stroke-width="1.5"/>
+<text x="976" y="196" text-anchor="middle" font-size="20" font-weight="700" fill="#08796e">RepositorioPDO</text>
+<path d="M976 218V1510" stroke="#abc8c7" stroke-width="1.8" fill="none" stroke-dasharray="7 5" />
+<rect x="1141" y="161" width="220" height="57" rx="9" fill="#e6f6f2" stroke="#abc8c7" stroke-width="1.5"/>
+<text x="1251" y="196" text-anchor="middle" font-size="20" font-weight="700" fill="#08796e">MySQL</text>
+<path d="M1251 218V1510" stroke="#abc8c7" stroke-width="1.8" fill="none" stroke-dasharray="7 5" />
+<path d="M146 268H418" stroke="#486570" stroke-width="1.8" fill="none" marker-end="url(#flecha)"/>
+<text x="282" y="259" text-anchor="middle" font-size="16" font-weight="600" fill="#122f3a">POST · clave y versión</text>
+<path d="M418 310H700" stroke="#486570" stroke-width="1.8" fill="none" marker-end="url(#flecha)"/>
+<text x="559" y="301" text-anchor="middle" font-size="16" font-weight="600" fill="#122f3a">revisar() · sesión y datos</text>
+<path d="M700 351H976" stroke="#486570" stroke-width="1.8" fill="none" marker-end="url(#flecha)"/>
+<text x="838" y="342" text-anchor="middle" font-size="16" font-weight="600" fill="#122f3a">Consultar alcance</text>
+<path d="M976 391H1251" stroke="#486570" stroke-width="1.8" fill="none" marker-end="url(#flecha)"/>
+<text x="1113.5" y="382" text-anchor="middle" font-size="16" font-weight="600" fill="#122f3a">Sede, autor y cuenta</text>
+<path d="M1251 430H700" stroke="#486570" stroke-width="1.8" fill="none" stroke-dasharray="7 5" marker-end="url(#flecha)"/>
+<text x="975.5" y="421" text-anchor="middle" font-size="16" font-weight="600" fill="#08796e">Permisos actuales</text>
+<rect x="54" y="450" width="1292" height="90" rx="5" fill="none" stroke="#abc8c7" stroke-width="1.5"/>
+<rect x="55" y="451" width="1290" height="32" rx="4" fill="#fff0df" stroke="none" stroke-width="1.5"/>
+<text x="73" y="473" text-anchor="start" font-size="16" font-weight="700" fill="#122f3a">break    [Rol, sede o autor sin permiso]</text>
+<path d="M700 521H146" stroke="#486570" stroke-width="1.8" fill="none" stroke-dasharray="7 5" marker-end="url(#flecha)"/>
+<text x="423" y="512" text-anchor="middle" font-size="16" font-weight="600" fill="#08796e">403 · Operación denegada</text>
+<path d="M700 588H976" stroke="#486570" stroke-width="1.8" fill="none" marker-end="url(#flecha)"/>
+<text x="838" y="579" text-anchor="middle" font-size="16" font-weight="600" fill="#122f3a">transaccion()</text>
+<path d="M976 631H1251" stroke="#486570" stroke-width="1.8" fill="none" marker-end="url(#flecha)"/>
+<text x="1113.5" y="622" text-anchor="middle" font-size="16" font-weight="600" fill="#122f3a">BEGIN y bloqueos</text>
+<path d="M1251 674H700" stroke="#486570" stroke-width="1.8" fill="none" stroke-dasharray="7 5" marker-end="url(#flecha)"/>
+<text x="975.5" y="665" text-anchor="middle" font-size="16" font-weight="600" fill="#08796e">Cuenta, expediente y clave registrada</text>
+<rect x="54" y="697" width="1292" height="92" rx="5" fill="none" stroke="#abc8c7" stroke-width="1.5"/>
+<rect x="55" y="698" width="1290" height="32" rx="4" fill="#e6f6f2" stroke="none" stroke-width="1.5"/>
+<text x="73" y="720" text-anchor="start" font-size="16" font-weight="700" fill="#122f3a">break    [Misma cuenta, clave, expediente y contenido]</text>
+<path d="M1251 769H146" stroke="#486570" stroke-width="1.8" fill="none" stroke-dasharray="7 5" marker-end="url(#flecha)"/>
+<text x="698.5" y="760" text-anchor="middle" font-size="16" font-weight="600" fill="#08796e">COMMIT de lectura · 303 al comprobante original</text>
+<path d="M700 840H976" stroke="#486570" stroke-width="1.8" fill="none" marker-end="url(#flecha)"/>
+<text x="838" y="831" text-anchor="middle" font-size="16" font-weight="600" fill="#122f3a">Validar detalle y origen</text>
+<path d="M976 880H1251" stroke="#486570" stroke-width="1.8" fill="none" marker-end="url(#flecha)"/>
+<text x="1113.5" y="871" text-anchor="middle" font-size="16" font-weight="600" fill="#122f3a">Bloquear medidores</text>
+<rect x="54" y="903" width="1292" height="90" rx="5" fill="none" stroke="#abc8c7" stroke-width="1.5"/>
+<rect x="55" y="904" width="1290" height="32" rx="4" fill="#fff0df" stroke="none" stroke-width="1.5"/>
+<text x="73" y="926" text-anchor="start" font-size="16" font-weight="700" fill="#122f3a">break    [Clave en conflicto, versión obsoleta, origen modificado, retroceso o período facturado]</text>
+<path d="M1251 974H146" stroke="#486570" stroke-width="1.8" fill="none" stroke-dasharray="7 5" marker-end="url(#flecha)"/>
+<text x="698.5" y="965" text-anchor="middle" font-size="16" font-weight="600" fill="#08796e">ROLLBACK · 409 sin cambios</text>
+<rect x="54" y="1017" width="1292" height="133" rx="5" fill="none" stroke="#abc8c7" stroke-width="1.5"/>
+<rect x="55" y="1018" width="1290" height="32" rx="4" fill="#e6f6f2" stroke="none" stroke-width="1.5"/>
+<text x="73" y="1040" text-anchor="start" font-size="16" font-weight="700" fill="#122f3a">alt    [Consumo hasta el límite o con excedente]</text>
+<text x="700" y="1080" text-anchor="middle" font-size="18" font-weight="600" fill="#122f3a">Hasta el límite     •     Cargo fijo + consumo × S/ 2</text>
+<path d="M55 1100H1345" stroke="#abc8c7" stroke-width="1.8" fill="none" stroke-dasharray="7 5" />
+<text x="700" y="1132" text-anchor="middle" font-size="18" font-weight="600" fill="#122f3a">Con excedente     •     Cargo fijo + límite × S/ 2 + (consumo − límite) × S/ 3</text>
+<path d="M700 1195H976" stroke="#486570" stroke-width="1.8" fill="none" marker-end="url(#flecha)"/>
+<text x="838" y="1186" text-anchor="middle" font-size="16" font-weight="600" fill="#122f3a">guardar()</text>
+<path d="M976 1237H1251" stroke="#486570" stroke-width="1.8" fill="none" marker-end="url(#flecha)"/>
+<text x="1113.5" y="1228" text-anchor="middle" font-size="16" font-weight="600" fill="#122f3a">Comprobante y cargos</text>
+<path d="M976 1278H1251" stroke="#486570" stroke-width="1.8" fill="none" marker-end="url(#flecha)"/>
+<text x="1113.5" y="1269" text-anchor="middle" font-size="16" font-weight="600" fill="#122f3a">Versión e historial</text>
+<rect x="54" y="1300" width="1292" height="90" rx="5" fill="none" stroke="#abc8c7" stroke-width="1.5"/>
+<rect x="55" y="1301" width="1290" height="32" rx="4" fill="#fff0df" stroke="none" stroke-width="1.5"/>
+<text x="73" y="1323" text-anchor="start" font-size="16" font-weight="700" fill="#122f3a">break    [Error de escritura]</text>
+<path d="M1251 1371H146" stroke="#486570" stroke-width="1.8" fill="none" stroke-dasharray="7 5" marker-end="url(#flecha)"/>
+<text x="698.5" y="1362" text-anchor="middle" font-size="16" font-weight="600" fill="#08796e">ROLLBACK · 500 sin cambios</text>
+<path d="M1251 1433H976" stroke="#486570" stroke-width="1.8" fill="none" stroke-dasharray="7 5" marker-end="url(#flecha)"/>
+<text x="1113.5" y="1424" text-anchor="middle" font-size="16" font-weight="600" fill="#08796e">COMMIT</text>
+<path d="M976 1477H146" stroke="#486570" stroke-width="1.8" fill="none" stroke-dasharray="7 5" marker-end="url(#flecha)"/>
+<text x="561" y="1468" text-anchor="middle" font-size="16" font-weight="600" fill="#08796e">303 · GET del expediente con su comprobante</text>
+</svg>
