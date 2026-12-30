@@ -9,6 +9,7 @@ final class ServicioConsumo
 
     private function validarAlcance(array $cuenta, array $exp, string $accion): void
     {
+        // Un cambio de rol no modifica el autor que consta en la cabecera original.
         $esAutor = $exp['autor_id'] === $cuenta['id'];
         $permitido = match ($accion) {
             'ver' => in_array($cuenta['rol'], ['operador','supervisor'], true),
@@ -79,6 +80,7 @@ final class ServicioConsumo
             }
             $periodo = $mes . '-01';
             $observacion = $this->texto($datos['observacion'] ?? '');
+            // Las lecturas se validan antes de escribir cualquier fila de la nueva versión.
             $lineas = $datos['lecturas'] ?? null;
             if (!is_array($lineas) || !array_is_list($lineas) || !$lineas) {
                 throw new ErrorHttp('Incluye al menos una lectura.');
@@ -186,6 +188,7 @@ final class ServicioConsumo
             if (!is_string($clave) || !preg_match('/^[a-zA-Z0-9_-]{8,80}$/D', $clave)) {
                 throw new ErrorHttp('La clave de confirmación no es válida.');
             }
+            // El orden de las propiedades JSON no modifica la identidad del envío.
             ksort($datos);
             $huella = hash('sha256', json_encode([$id, $datos], JSON_THROW_ON_ERROR));
             $previa = $this->repo->buscarClave($clave);

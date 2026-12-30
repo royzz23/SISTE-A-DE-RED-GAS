@@ -52,7 +52,7 @@ final class RepositorioPDO implements Repositorio
         $sql = 'SELECT c.id, c.usuario, c.nombre, c.rol, c.sede_id, s.nombre AS sede
                   FROM cuentas c JOIN sedes s ON s.id = c.sede_id
                  WHERE c.id = ? AND c.activa = 1';
-        return $this->uno($sql . ($bloquear ? ' FOR SHARE' : ''), [$id])
+        return $this->uno($sql . ($bloquear ? ' LOCK IN SHARE MODE' : ''), [$id])
             ?? throw new ErrorHttp('Inicia sesión para continuar.', 401);
     }
 
@@ -67,7 +67,7 @@ final class RepositorioPDO implements Repositorio
         // Solo se suman lecturas de la última versión enviada.
         $sql = "SELECT c.id, c.periodo, c.estado, c.version, c.actualizado, a.nombre AS autor,
                        GROUP_CONCAT(d.medidor ORDER BY d.medidor SEPARATOR ', ') AS medidores,
-                       SUM(CAST(d.actual AS SIGNED) - d.anterior) AS consumo, f.total
+                       SUM(CAST(d.actual AS SIGNED) - CAST(d.anterior AS SIGNED)) AS consumo, f.total
                   FROM consumos c JOIN cuentas a ON a.id = c.autor_id
                   JOIN historial h ON h.consumo_id = c.id AND h.version = c.version
                   JOIN detalle_consumo d ON d.consumo_id = c.id AND d.version = h.version_detalle
@@ -84,7 +84,7 @@ final class RepositorioPDO implements Repositorio
                   FROM consumos c
                   JOIN historial h ON h.consumo_id = c.id AND h.version = c.version
                   JOIN cuentas a ON a.id = c.autor_id WHERE c.id = ?';
-        return $this->uno($sql . ($bloquear ? ' FOR UPDATE OF c, h' : ''), [$id])
+        return $this->uno($sql . ($bloquear ? ' FOR UPDATE' : ''), [$id])
             ?? throw new ErrorHttp('Expediente inexistente.', 404);
     }
 
@@ -187,6 +187,8 @@ final class RepositorioPDO implements Repositorio
 
     public function guardar(array $exp, int $cuenta, string $clave, string $huella, Tarifa $tarifa, array $cargos): void
     {
+        // La clave y el tarifario se escriben en la cabecera del comprobante.
+        // Si falla un cargo posterior, el servicio revierte también esta primera escritura.
         $total = array_sum(array_column($cargos, 'importe'));
         $this->ejecutar('INSERT INTO confirmaciones
             (consumo_id,sede_id,cuenta_id,version,clave,huella,limite,fijo,tarifa_base,tarifa_extra,total)

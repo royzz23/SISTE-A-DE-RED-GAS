@@ -1,0 +1,6 @@
+Options -Indexes
+<IfModule mod_rewrite.c>
+    RewriteEngine On
+    RewriteRule ^(?:config|vendor|src|sql|pruebas|vistas|diagramas|\.git)(?:/|$) - [F,L,NC]
+    RewriteRule \.(?:json|lock|md|bundle)$ - [F,L,NC]
+</IfModule>

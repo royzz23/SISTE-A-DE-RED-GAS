@@ -38,9 +38,8 @@ final class Conexion
     {
         $pdo = self::abrir($config, false);
         $base = $config['base'];
-        $pdo->exec("CREATE DATABASE IF NOT EXISTS " . chr(96) . $base . chr(96) .
-                   " CHARACTER SET utf8mb4 COLLATE utf8mb4_unicode_ci");
-        $pdo->exec("USE " . chr(96) . $base . chr(96));
+        $pdo->exec("CREATE DATABASE IF NOT EXISTS `$base` CHARACTER SET utf8mb4 COLLATE utf8mb4_unicode_ci");
+        $pdo->exec("USE `$base`");
         if ($pdo->query('SHOW TABLES')->fetchColumn() !== false) {
             throw new InvalidArgumentException("La base $base ya contiene tablas.");
         }
