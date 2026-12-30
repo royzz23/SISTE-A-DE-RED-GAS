@@ -1,0 +1,14 @@
+{
+    "name": "gasred/consumo",
+    "description": "Gestión de lecturas y facturación de gas por tramos",
+    "type": "project",
+    "require": {
+        "php": ">=8.1",
+        "ext-pdo_mysql": "*",
+        "ext-mysqli": "*"
+    },
+    "autoload": {
+        "psr-4": { "GasRed\\": "src/" }
+    },
+    "config": { "sort-packages": true }
+}
