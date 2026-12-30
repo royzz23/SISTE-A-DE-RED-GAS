@@ -6,7 +6,7 @@ use GasRed\Controlador;
 use GasRed\ErrorHttp;
 use GasRed\Tarifa;
 
-require dirname(__DIR__) . '/vendor/autoload.php';
+require dirname(__DIR__) . '/src/inicio.php';
 date_default_timezone_set('America/Lima');
 ini_set('display_errors', '0');
 ini_set('session.use_strict_mode', '1');

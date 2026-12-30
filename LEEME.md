@@ -4,11 +4,12 @@ Actividad 07 · Caso 01
 
 ## Entorno local
 
-PHP 8.1 o superior con PDO MySQL y MySQLi. MySQL 8 con InnoDB. El ZIP incluye el cargador de Composer y los recursos compilados de React 18.
+PHP 8.1 o superior con PDO MySQL y MySQLi. MySQL 8 con InnoDB. Composer genera el cargador de clases. El repositorio incluye los recursos compilados de React 18.
 
 La configuración de `config/ejemplo.php` usa `127.0.0.1`, puerto `3306`, base `gas_caso01` y la cuenta local `root` sin contraseña. Admite las variables `GAS_DB_HOST`, `GAS_DB_PORT`, `GAS_DB_NAME`, `GAS_DB_USER` y `GAS_DB_PASS`. El usuario de instalación necesita permisos para crear la base, sus tablas y el procedimiento almacenado.
 
 ```sh
+composer install --no-dev
 php sql/instalar.php
 php -S 127.0.0.1:8080 -t public
 ```
@@ -39,4 +40,4 @@ El expediente 0001 pertenece a Centro. G1 registra 120 y 135 m³ en noviembre de
 
 Las pruebas requieren Node.js 20 o superior y PHP disponible en la consola. Crean una base temporal independiente, con permisos para crear disparadores y eliminar esa base al terminar. El límite inicial de 10 m³ se configura con `GAS_LIMITE`. Los comprobantes conservan el límite aplicado.
 
-[Resultados y consultas de control](evidencias.md) · [Casos de uso](diagramas/01_casos_de_uso.svg) · [Secuencia](diagramas/02_secuencia.svg) · [Clases](diagramas/03_clases.svg) · [Historial Git](historial.bundle)
+[Resultados y consultas de control](evidencias.md) · [Casos de uso](diagramas/01_casos_de_uso.svg) · [Secuencia](diagramas/02_secuencia.svg) · [Clases](diagramas/03_clases.svg) · [Capturas de las pruebas](EVIDENCIA/EVIDENCIA.docx)

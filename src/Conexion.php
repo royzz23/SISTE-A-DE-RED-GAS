@@ -33,6 +33,17 @@ final class Conexion
         return $pdo;
     }
 
+    /** HeidiSQL usa la cabecera de cada archivo. PDO ya seleccionó la base configurada. */
+    public static function script(string $archivo): string
+    {
+        $sql = file_get_contents(dirname(__DIR__) . "/sql/$archivo.sql");
+        $partes = explode('USE gas_caso01;', $sql, 2);
+        if (count($partes) !== 2) {
+            throw new InvalidArgumentException("Falta la selección de base en $archivo.");
+        }
+        return $partes[1];
+    }
+
     /** Crea una base nueva. Una base que ya contiene tablas queda intacta. */
     public static function instalar(array $config): void
     {
@@ -44,7 +55,7 @@ final class Conexion
             throw new InvalidArgumentException("La base $base ya contiene tablas.");
         }
         foreach (['01_esquema', '02_resumen', '03_datos'] as $archivo) {
-            $pdo->exec(file_get_contents(dirname(__DIR__) . "/sql/$archivo.sql"));
+            $pdo->exec(self::script($archivo));
         }
     }
 }

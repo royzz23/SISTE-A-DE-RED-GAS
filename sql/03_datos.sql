@@ -1,3 +1,5 @@
+USE gas_caso01;
+
 INSERT INTO sedes (id, nombre) VALUES (1,'Centro'), (2,'Sur');
 
 SET @hash = '$2y$10$69u0f4YVEr0N/6m4uWyjNu1St4PNu1HDW6XsBaqQ.DDT.f4dbFw02';

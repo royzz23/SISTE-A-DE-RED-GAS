@@ -8,7 +8,7 @@ if (PHP_SAPI !== 'cli') {
     exit;
 }
 
-require dirname(__DIR__) . '/vendor/autoload.php';
+require dirname(__DIR__) . '/src/inicio.php';
 $config = Conexion::config();
 $medidor = $argv[1] ?? 'G1';
 $periodo = ($argv[2] ?? '2026-11') . '-01';

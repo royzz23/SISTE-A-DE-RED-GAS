@@ -1,3 +1,5 @@
+USE gas_caso01;
+
 -- El intervalo semiabierto incluye todo el último día y permite usar el índice.
 CREATE PROCEDURE resumen_medidores(
     IN p_sede SMALLINT UNSIGNED, IN p_desde DATE, IN p_hasta DATE

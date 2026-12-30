@@ -8,7 +8,7 @@ if (PHP_SAPI !== 'cli') {
     exit;
 }
 
-require dirname(__DIR__) . '/vendor/autoload.php';
+require dirname(__DIR__) . '/src/inicio.php';
 $config = Conexion::config();
 Conexion::instalar($config);
 echo "Base {$config['base']} creada.\n";

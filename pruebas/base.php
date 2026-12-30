@@ -8,7 +8,7 @@ if (PHP_SAPI !== 'cli') {
     exit;
 }
 
-require dirname(__DIR__) . '/vendor/autoload.php';
+require dirname(__DIR__) . '/src/inicio.php';
 $config = Conexion::config();
 $base = $config['base'];
 // El nombre aleatorio lo reserva el proceso de prueba. La base de trabajo queda fuera.
@@ -31,7 +31,7 @@ if ($argv[1] === 'restaurar') {
               'consumos','medidores','cuentas','sedes'] as $tabla) {
         $pdo->exec("DELETE FROM $tabla");
     }
-    $pdo->exec(file_get_contents(dirname(__DIR__) . '/sql/03_datos.sql'));
+    $pdo->exec(Conexion::script('03_datos'));
     exit;
 }
 $sql = stream_get_contents(STDIN);

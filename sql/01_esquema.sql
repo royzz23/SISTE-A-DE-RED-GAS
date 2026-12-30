@@ -1,3 +1,6 @@
+CREATE DATABASE IF NOT EXISTS gas_caso01 CHARACTER SET utf8mb4 COLLATE utf8mb4_unicode_ci;
+USE gas_caso01;
+
 -- El medidor pertenece a una sola sede. El par (medidor, período)
 -- identifica la obligación de pago, incluso entre dos expedientes distintos.
 CREATE TABLE sedes (
